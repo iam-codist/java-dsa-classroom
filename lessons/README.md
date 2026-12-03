@@ -24,4 +24,10 @@ Read in order if the topic is new to you. Every implementation keeps both a `hea
 
 The table shows worst-case time. Each list stores O(n) nodes. Each operation uses O(1) auxiliary space.
 
+### Linked-list interview practice
+
+| Difficulty | Problem | Runnable Java example |
+| --- | --- | --- |
+| Easy | [Merge two sorted lists](linked-lists/interview/merge-two-sorted-lists.md) | [MergeTwoSortedLists.java](linked-lists/interview/MergeTwoSortedLists.java) |
+
 [Adding a classroom topic](../CONTRIBUTING.md)
